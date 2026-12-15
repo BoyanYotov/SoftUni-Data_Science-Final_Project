@@ -1,13 +1,21 @@
-# Business Master Data Quality Assessment: 
-## *Completeness, agreement, and statistical evidence from two Chicago datasets*
+# Business Master Data Quality Assessment: *Completeness, agreement, and statistical evidence from two Chicago datasets*
 
 ## Overview
+This final project for the SoftUni Data Science project assesses business master data quality using two real-world Chicago datasets. It applies Python, statistical hypothesis testing, and a Weighted Data Quality Index to evaluate data completeness, consistency, and cross-source agreement. The analysis also explores business name standardization and the reliability of data quality scoring.
 
 ## Research question
+> How can we measure business-record quality transparently, and what do two separately maintained Chicago datasets reveal about completeness, missingness and cross-source agreement?
 
 ## Main result
 
 ## Repository structure
+```text
+SoftUni-Data_Science-Final_Project/
+├── README.md
+├── notebook
+├── requirements
+└── data/
+```
 
 ## Methods
 
