@@ -8,6 +8,10 @@ This final project for the SoftUni Data Science project assesses business master
 
 ## Main result
 
+
+
+
+
 ## Repository structure
 ```text
 SoftUni-Data_Science-Final_Project/
@@ -19,10 +23,23 @@ SoftUni-Data_Science-Final_Project/
 
 ## Methods
 
+
+
+
 ## Reproduce offline
+
+
+
+
 
 ## Scope, quality and publication cautions
 
+
+
+
+
 ## Academic integrity and AI assistance
+AI tools were used for language improvement, code suggestions, and review. The author reviewed, executed, and validated the submitted content, takes responsibility for it.
 
 ## References
+See section References in the end of the notebook.
