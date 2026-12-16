@@ -15,10 +15,14 @@ This final project for the SoftUni Data Science project assesses business master
 ## Repository structure
 ```text
 SoftUni-Data_Science-Final_Project/
+├── notebooks/
+│   └── business_master_data_quality.ipynb
+├── data/
+│   └── r5kz-chrr.csv                   # Chicago Business Licenses
+│   └── 4ijn-s7e5.csv                   # Chicago Food Inspections
 ├── README.md
-├── notebook
-├── requirements
-└── data/
+├── requirements.txt
+└── 
 ```
 
 ## Methods
