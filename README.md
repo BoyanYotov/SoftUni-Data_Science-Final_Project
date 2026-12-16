@@ -20,6 +20,7 @@ SoftUni-Data_Science-Final_Project/
 ├── data/
 │   └── r5kz-chrr.csv                   # Chicago Business Licenses
 │   └── 4ijn-s7e5.csv                   # Chicago Food Inspections
+├── outputs/
 ├── README.md
 ├── requirements.txt
 └── 
