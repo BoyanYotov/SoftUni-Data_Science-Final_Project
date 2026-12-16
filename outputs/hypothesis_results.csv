@@ -1,0 +1,4 @@
+Hypothesis,raw p,Holm p,Reject H0 at .05
+H1 category,0.0,0.0,True
+H2 paired agreement,1.9145038803978106e-98,1.9145038803978106e-98,True
+H3 geography,0.0,0.0,True
